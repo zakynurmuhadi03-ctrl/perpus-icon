@@ -1,13 +1,21 @@
 import { GlobeAltIcon } from '@heroicons/react/24/outline';
-import { lusitana } from '@/app/ui/fonts';
 
 export default function AcmeLogo() {
   return (
     <div
-      className={`${lusitana.className} flex flex-row items-center leading-none text-white`}
+      style={{
+        display: 'flex',
+        flexDirection: 'row',
+        alignItems: 'center',
+        gap: 8,
+        backgroundColor: '#2563eb',
+        padding: '16px 20px',
+        borderRadius: 10,
+        color: 'white',
+      }}
     >
-      <GlobeAltIcon className="h-12 w-12 rotate-[15deg]" />
-      <p className="text-[44px]">Acme</p>
+      <GlobeAltIcon style={{ width: 28, height: 28, color: 'white' }} />
+      <p style={{ fontSize: 22, fontWeight: 700, margin: 0, color: 'white' }}>Acme</p>
     </div>
   );
 }
